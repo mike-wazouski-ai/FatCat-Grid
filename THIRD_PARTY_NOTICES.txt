@@ -1,0 +1,15 @@
+FatCat Grid - third-party components
+====================================
+This add-on bundles or drives programs written by other people. Their credits and licences stay with them and must be
+kept when you pass the add-on on.
+
+* FatCat downloader (adapted from the upstream model download/convert script, fatcat/fatcat.py) - original credits are in that file's header
+  (Rennervate, tracerx).
+* binzDecrypt (fatcat/tools/binzDecrypt) - credits in the FatCat source header (revetix).
+* OpenSceneGraph "osgconv" and its plugins (fatcat/tools/OsgConv) - OpenSceneGraph Public License / LGPL; licence
+  texts of the upstream project apply.
+* Microsoft Visual C++ runtime DLLs (Windows build only) - unmodified, signed by Microsoft; licence text next to them.
+* Blender, Python, NumPy and Pillow are used as installed; their own licences apply.
+
+Models you download belong to their authors and carry their own licences (see each model's page). Only use models you
+are allowed to use.
